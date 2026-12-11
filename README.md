@@ -108,6 +108,22 @@ Postman and Open Collection request collections.
 - [Tavily Web Crawl Research API](https://apis.io/collections/tavily/open-tavily-research-api/)
 - [Tavily Web Crawl Search API](https://apis.io/collections/tavily/open-tavily-search-api/)
 
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Tavily Crawl Api Phrasing Overlay](https://apis.io/overlays/tavily/tavily-crawl-api-phrasing-overlay/)
+- [Tavily Extract Api Phrasing Overlay](https://apis.io/overlays/tavily/tavily-extract-api-phrasing-overlay/)
+- [Tavily Map Api Phrasing Overlay](https://apis.io/overlays/tavily/tavily-map-api-phrasing-overlay/)
+- [Tavily Research Api Phrasing Overlay](https://apis.io/overlays/tavily/tavily-research-api-phrasing-overlay/)
+- [Tavily Search Api Phrasing Overlay](https://apis.io/overlays/tavily/tavily-search-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tavily API Rules](https://apis.io/rules/tavily/tavily-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -116,11 +132,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Tavily Domain Security](https://apis.io/security/tavily/tavily-domain-security/)
 - [Tavily Trust Center](https://apis.io/security/tavily/tavily-trust-center/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Tavily Plans Pricing](https://apis.io/plans/tavily/tavily-plans-pricing/)
+- [Tavily Price Estimates](https://apis.io/plans/tavily/tavily-price-estimates/)
 
 #### Rate limits (1)
 
@@ -140,26 +157,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.tavily.com)
 - [Documentation](https://docs.tavily.com)
+- [Getting started](https://docs.tavily.com/agents)
+- [API reference](https://docs.tavily.com/changelog)
 - [Pricing](https://www.tavily.com/pricing)
 - [Blog](https://blog.tavily.com)
 - [Terms of service](https://www.tavily.com/terms)
 - [Privacy policy](https://www.tavily.com/privacy)
 - [GitHub](https://github.com/tavily-ai)
+- [Status](https://status.tavily.com/)
 
 ## API Evangelist rating
 
-**Kin Score 39.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 49.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 49.0 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 33.3 |
-| Access clarity | 57.9 |
+| Contract quality | 55.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 93.6 |
 
-**Agent readiness 46.2** — agent-ready (gated down from agent-native)
+**Agent readiness 45.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,8 +204,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tavily/](https://apis.io/providers/tavily/).
 
